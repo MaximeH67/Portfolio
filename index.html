@@ -1,14 +1,160 @@
 <!DOCTYPE html>
 <html lang="fr">
-    <head>Test</head>
-    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MWW9H6Z4"></script>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Maxime Hans</title>
+    <meta name="description" content="Portfolio de Maxime Hans, étudiant en BTS SIO SISR. Découvrez mon parcours, mes compétences et mes projets.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+-- Script Google Analytics --
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MWW9H6Z4"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>
+
 <body>
-    <h1>Ceci est un index html de test</h1>
+    <header>
+        <nav>
+            <div class="logo">MH.</div>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#presentation">Présentation</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#parcours">Parcours</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#veille">Veille Tech</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="accueil" class="hero">
+            <div>
+                <h1>Maxime Hans</h1>
+                <h2>Étudiant en BTS SIO option SISR</h2>
+                <p>Futur technicien informatique, passionné par l'aéronautique.</p>
+                <a href="#presentation" class="btn">Découvrir mon profil</a>
+            </div>
+        </section>
+
+        <section id="presentation">
+            <h2>Qui suis-je ?</h2>
+            <p>Je m'appelle Maxime, j'ai 19 ans et je suis actuellement en formation BTS SIO (Services Informatiques aux Organisations) option SISR.</p>
+            <p>Mon parcours est atypique : après avoir débuté en Bachelor aéronautique à l'IPSA Toulouse et travaillé 6 mois comme agent de piste à l'aéroport de Strasbourg-Entzheim, j'ai choisi de me réorienter vers l'informatique. C'est un domaine d'exigence technique où je retrouve la même rigueur que dans l'aviation.</p>
+        </section>
+
+        <section id="competences">
+            <h2>Mes Compétences</h2>
+            <div class="grid-container">
+                <article class="card">
+                    <h3>Administration Systèmes &amp; Réseaux</h3>
+                    <p>Déploiement d'environnements virtualisés sous VirtualBox, gestion des groupes et des permissions sous Windows 11 Pro, et configuration de serveurs Linux (Debian).</p>
+                </article>
+
+                <article class="card">
+                    <h3>Support Utilisateur</h3>
+                    <p>Assistance et support technique N1/N2/N3 : résolution d'incidents utilisateurs multi-environnements (Outlook, smartphones iOS, postes Windows et applications métiers).</p>
+                </article>
+
+                <article class="card">
+                    <h3>Développement &amp; Scripting</h3>
+                    <p>Création de ressources FiveM en Lua, intégration web (HTML, CSS, JS) pour des interfaces NUI, et gestion de bases de données MySQL.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="parcours">
+            <h2>Mon Parcours Scolaire</h2>
+            <ul class="timeline">
+                <li class="parcours-item">
+                    <strong>2026 - 2028</strong> - BTS SIO option SISR | Alternant Technicien Support Informatique
+                </li>
+                <li class="parcours-item">
+                    <strong>2025</strong> - Bachelor Aéronautique (IPSA Toulouse - 1 semestre)
+                </li>
+                <li class="parcours-item">
+                    <strong>2023 - 2025</strong> - BAC STI2D option SIN (Systèmes d'Information et Numérique)
+                </li>
+            </ul>
+        </section>
+
+        <section id="projets">
+            <h2>Mes Projets</h2>
+            <div class="grid-container">
+                <article class="card">
+                    <h3>Page 404 en un seul prompt</h3>
+                    <p>À l'aide de l'IA et d'un seul prompt, comment peut être créée une page d'erreur 404 sur nos centres d'intérêt ?</p>
+                </article>
+
+                <article class="card">
+                    <h3>Projet N°2</h3>
+                    <p>À définir</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="veille">
+            <h2>Veille Technologique</h2>
+            <p class="section-intro">La veille technologique est essentielle dans notre métier pour rester informé des dernières failles, mises à jour et évolutions matérielles ou logicielles.</p>
+
+            <div class="grid-container">
+                <article class="card">
+                    <h3>Sujet de Veille</h3>
+                    <p>Comment l'IA est-elle appliquée au support IT, à l'administration des systèmes et à la détection des menaces ? Automatisation du diagnostic, gain de temps opérationnel et sécurisation des données d'entreprise.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Dernier article marquant</h3>
+                    <p><strong>Comment l’IA transforme concrètement les opérations de cybersécurité en entreprise ?</strong> - <em>05/05/2026</em></p>
+                    <p>Passer de 15 minutes à moins d'une minute pour analyser un site web : c'est possible grâce aux nouveaux agents IA qui font gagner un temps considérable et réduisent fortement les failles de sécurité.</p>
+                    <a href="https://www.usine-digitale.fr/cybersecurite/de-15-minutes-a-moins-dune-minute-par-site-analyse-comment-lia-transforme-concretement-les-operations-de-cybersecurite-en-entreprise.7TGFLG2RPZEFRKPOQ2AT6G465A.html" target="_blank" rel="noopener noreferrer" class="btn btn-small">Lire l'article complet</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Me Contacter</h2>
+            <p class="section-intro">Vous pouvez me contacter via ce formulaire ou me retrouver sur LinkedIn.</p>
+            <form action="#" method="POST" class="contact-form">
+                <div class="form-group">
+                    <label for="user_type">Vous êtes ?</label>
+                    <select id="user_type" name="user_type">
+                        <option value="entreprise">Une entreprise</option>
+                        <option value="etudiant">Un étudiant</option>
+                        <option value="professeur">Un professeur</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="name">Nom / Entreprise</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Adresse e-mail</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Votre message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <div class="button-group">
+                    <button type="submit" class="btn">Envoyer le message</button>
+                    <a href="https://www.linkedin.com/in/maxime-hans-a8354639b" target="_blank" rel="noopener noreferrer" class="btn btn-linkedin" title="Mon profil LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Maxime Hans - Portfolio réalisé dans le cadre de l'épreuve U5 (BTS SIO).</p>
+        <p><a href="#">Mentions légales</a></p>
+    </footer>
 </body>
 </html>
-
